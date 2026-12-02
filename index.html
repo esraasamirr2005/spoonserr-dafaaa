@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مقترح سبونسر – حملة دفا وأمان</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#16263a;--mut:#5a6b80;--line:#dde3ec;--brand:#12355b;--acc:#e8751a;--soft:#e8eef7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1624;--card:#13243a;--ink:#eaf0f8;--mut:#9fb2c8;--line:#233a56;--brand:#8ec0f2;--soft:#1b3250;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1624;--card:#13243a;--ink:#eaf0f8;--mut:#9fb2c8;--line:#233a56;--brand:#8ec0f2;--soft:#1b3250;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;line-height:1.8}
+.w{max-width:1050px;margin:auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#0e2a49,#1d4a7c);color:#fff;padding:70px 0 60px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(232,117,26,.18);animation:fl 9s ease-in-out infinite}
+.hero:before{width:320px;height:320px;top:-120px;left:-80px}.hero:after{width:220px;height:220px;bottom:-90px;right:10%;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(24px) scale(1.08)}}
+.k{color:#f7b267;font-weight:600}.hero h1{font-size:clamp(40px,9vw,76px);margin:6px 0;font-weight:800;line-height:1.3}
+.hero p{margin:0;color:#cfdcec;font-size:18px}.per{display:inline-block;margin-top:16px;background:rgba(255,255,255,.12);padding:6px 16px;border-radius:20px;font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 18px;text-align:center;min-width:120px}
+.pill b{display:block;font-size:24px}.pill span{font-size:12px;color:#cfdcec}
+section{padding:46px 0 6px}h2{font-size:26px;margin:0 0 6px;color:var(--brand)}.sub{color:var(--mut);margin:0 0 20px;font-size:14px}
+.seg{display:inline-flex;background:var(--soft);border-radius:30px;padding:4px;margin-bottom:18px}
+.seg button{border:0;background:none;color:var(--ink);font:inherit;font-size:14px;padding:7px 20px;border-radius:24px;cursor:pointer;transition:.25s}
+.seg button.on{background:var(--acc);color:#fff;box-shadow:0 4px 12px rgba(232,117,26,.4)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 10px;text-align:center;transition:transform .3s}
+.st:hover{transform:translateY(-4px)}.st b{display:block;font-size:24px;color:var(--brand);font-weight:800;direction:ltr}.st span{font-size:13px;color:var(--mut)}
+.roi{margin-top:14px;background:var(--card);border:1px dashed var(--acc);border-radius:14px;padding:12px 18px;font-size:15px}.roi b{color:var(--acc)}
+.tl{display:flex;gap:4px;margin:6px 0 8px}.tl button{border:0;border-radius:10px;color:#fff;font:inherit;font-weight:600;font-size:13px;padding:22px 2px;cursor:pointer;transform-origin:right;animation:gr .8s both;transition:filter .2s,transform .2s;min-width:0}
+.tl button:hover{filter:brightness(1.15);transform:translateY(-4px)}@keyframes gr{from{transform:scaleX(0);opacity:0}}
+.tld{display:flex;gap:4px;font-size:11px;color:var(--mut);text-align:center}.tld div{min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;cursor:pointer;text-align:right;font:inherit;color:var(--ink);transition:.3s;position:relative;overflow:hidden}
+.vc:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(18,53,91,.18);border-color:var(--acc)}
+.vc .n{position:absolute;left:12px;top:4px;font-size:54px;font-weight:800;color:var(--soft)}.vc h3{margin:0 0 4px;font-size:19px;position:relative}.vc small{color:var(--mut);display:block}.vc em{display:block;margin-top:12px;font-style:normal;color:var(--acc);font-weight:600;font-size:13px}
+.bar{height:8px;background:var(--soft);border-radius:6px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:6px;transition:width .9s}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px}
+.chip{display:inline-block;background:var(--soft);color:var(--brand);border-radius:16px;padding:4px 14px;margin:3px 0 3px 6px;font-size:14px;transition:.2s}.chip:hover{background:var(--acc);color:#fff;transform:scale(1.06)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.ac{border-bottom:1px solid var(--line)}.ac button{width:100%;text-align:right;background:none;border:0;color:var(--ink);font:inherit;font-weight:600;padding:12px 0;cursor:pointer;display:flex;justify-content:space-between}
+.ac div{max-height:0;overflow:hidden;color:var(--mut);font-size:14px;transition:max-height .4s}.ac.o div{max-height:120px;padding-bottom:12px}.ac.o button span{transform:rotate(45deg)}.ac button span{transition:.3s;color:var(--acc)}
+.end{background:linear-gradient(135deg,#0e2a49,#1d4a7c);color:#fff;text-align:center;padding:90px 18px calc(90px + env(safe-area-inset-bottom,0px));margin-top:50px}.end h2{color:#fff;font-size:clamp(44px,10vw,80px);margin:0}.end p{color:#cfdcec;font-size:22px;margin:10px 0 0}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+.ov{position:fixed;inset:0;background:rgba(5,12,22,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:50;backdrop-filter:blur(4px)}.ov.on{display:flex}
+.md{background:var(--card);border-radius:20px;max-width:620px;width:100%;max-height:90vh;overflow:auto;padding:24px;animation:pop .35s}@keyframes pop{from{transform:scale(.85);opacity:0}}
+.md h3{font-size:26px;margin:0;color:var(--brand)}.mg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}.mg .st b{font-size:19px}.mg .st small{display:block;color:var(--mut);font-size:11px;direction:ltr}
+.nv{display:flex;justify-content:space-between;gap:8px}.nv button,.cl{border:0;border-radius:12px;padding:9px 16px;font:inherit;cursor:pointer;background:var(--soft);color:var(--brand);font-weight:600}.cl{background:var(--acc);color:#fff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+bdi{direction:ltr;unicode-bidi:isolate}
+</style></head><body>
+<header class="hero"><div class="w"><div class="k">مقترح سبونسر</div><h1>حملة دفا وأمان</h1><p>صناع الحياة الشرقية</p><span class="per">من 2 ديسمبر 2026 إلى 3 يناير 2027</span>
+<div class="pills"><div class="pill"><b>6,600ج</b><span>إجمالي الميزانية</span></div><div class="pill"><b>33 يوم</b><span>تشغيل متواصل</span></div><div class="pill"><b>7</b><span>فيديوهات</span></div><div class="pill"><b>200ج</b><span>في اليوم لكل فيديو</span></div></div></div></header>
+<main class="w">
+<section class="rv"><h2>النتائج المتوقعة</h2>
+<div class="seg" id="sc"><button data-s="low">الأدنى</button><button data-s="mid" class="on">المتوقع</button><button data-s="high">الأعلى</button></div>
+<div class="grid" id="tot"></div><div class="roi" id="roi"></div></section>
+<section class="rv"><h2>الجدول الزمني</h2><p class="sub">اضغط على أي فيديو لتفاصيله</p><div class="tl" id="tl"></div><div class="tld" id="tld"></div></section>
+<section class="rv"><h2>الفيديوهات</h2><p class="sub">كل فيديو بميزانية 200ج في اليوم</p><div class="cards" id="cards"></div></section>
+<section class="rv"><h2>الجمهور المستهدف</h2><p class="sub">الشرقية، سن 28 – 50 سنة، رجال وسيدات</p><div class="two"><div class="box"><b>كل مراكز محافظة الشرقية</b><p class="sub" style="margin:2px 0 12px">الزقازيق + 60 كيلومتر حواليها</p><div id="ct"></div></div><div class="box"><b>الاهتمامات</b><div id="it"></div></div></div></section>
+<section class="rv"><h2>خطوات التشغيل</h2><p class="sub">اضغط على الخطوة</p><div class="box" id="ac"></div></section>
+</main>
+<footer class="end"><h2>دفا وأمان</h2><p>صناع الحياة الشرقية</p></footer>
+<div class="ov" id="ov"><div class="md" id="md"></div></div>
+<script>
+const V=[{"n": 1, "name": "باند اللحاف", "days": 4, "budget": 800, "cta": "دفا", "reach": [35000, 57000], "views": [16000, 28000], "eng": [700, 1400], "clicks": [450, 1000], "msgs": [22, 35], "avg": [120, 200], "don": [2500, 7000], "cpm": [23, 36], "s": 1, "e": 4}, {"n": 2, "name": "الأسقف", "days": 6, "budget": 1200, "cta": "سقف", "reach": [53000, 84000], "views": [24000, 43000], "eng": [1100, 2050], "clicks": [750, 1500], "msgs": [32, 51], "avg": [150, 250], "don": [5000, 13000], "cpm": [24, 38], "s": 5, "e": 10}, {"n": 3, "name": "الكسوة", "days": 5, "budget": 1000, "cta": "كسوة", "reach": [43000, 70000], "views": [19000, 35000], "eng": [900, 1750], "clicks": [600, 1200], "msgs": [27, 43], "avg": [120, 200], "don": [3000, 8500], "cpm": [23, 37], "s": 11, "e": 15}, {"n": 4, "name": "وصلات المياه", "days": 6, "budget": 1200, "cta": "مياه", "reach": [53000, 84000], "views": [24000, 43000], "eng": [1100, 2050], "clicks": [750, 1500], "msgs": [32, 51], "avg": [150, 250], "don": [5000, 13000], "cpm": [24, 38], "s": 16, "e": 21}, {"n": 5, "name": "الوجبات", "days": 4, "budget": 800, "cta": "وجبة", "reach": [35000, 57000], "views": [16000, 28000], "eng": [700, 1400], "clicks": [450, 1000], "msgs": [22, 35], "avg": [100, 150], "don": [2000, 5000], "cpm": [23, 36], "s": 22, "e": 25}, {"n": 6, "name": "الكفالة", "days": 4, "budget": 800, "cta": "كفالة", "reach": [31000, 49000], "views": [14000, 24000], "eng": [550, 1100], "clicks": [400, 900], "msgs": [18, 28], "avg": [200, 300], "don": [3500, 8500], "cpm": [29, 44], "s": 26, "e": 29}, {"n": 7, "name": "العداد", "days": 4, "budget": 800, "cta": "شارك", "reach": [35000, 57000], "views": [16000, 28000], "eng": [700, 1400], "clicks": [450, 1000], "msgs": [22, 35], "avg": [120, 200], "don": [2500, 7000], "cpm": [23, 36], "s": 30, "e": 33}],TB=6600,M=["","يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],C=["#e8751a","#12355b","#2f7fc1","#e8751a","#12355b","#2f7fc1","#e8751a"];
+const $=i=>document.getElementById(i),f=n=>Math.round(n).toLocaleString('en'),dt=d=>{const x=new Date(Date.UTC(2026,11,1+d));return x.getUTCDate()+" "+M[x.getUTCMonth()+1]};
+let sc="mid";const pick=(a,s)=>s=="low"?a[0]:s=="high"?a[1]:(a[0]+a[1])/2;
+const tot=k=>V.reduce((t,v)=>t+pick(v[k],sc),0);
+const L=[["reach","Reach"],["views","Views"],["eng","Engagement"],["clicks","Clicks"],["msgs","رسائل"],["don","تبرعات (ج)"]];
+function cu(el,to){const from=+el.dataset.v||0;el.dataset.v=to;if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=f(to);return}const t0=performance.now();(function s(t){const p=Math.min((t-t0)/800,1),e=1-Math.pow(1-p,3);el.textContent=f(from+(to-from)*e);if(p<1)requestAnimationFrame(s)})(t0)}
+function renderTot(){$("tot").innerHTML=L.map(([k,l])=>`<div class="st"><b data-k="${k}">0</b><span>${l}</span></div>`).join("");
+document.querySelectorAll("#tot b").forEach(b=>cu(b,tot(b.dataset.k)));
+const d=tot("don"),m=tot("msgs");$("roi").innerHTML=`العائد المتوقع: كل 1ج إعلان بيجيب <b>${(d/TB).toFixed(1)}ج</b> تبرعات، وتكلفة الرسالة حوالي <b>${f(TB/m)}ج</b>`}
+$("sc").onclick=e=>{const b=e.target.closest("button");if(!b)return;sc=b.dataset.s;document.querySelectorAll("#sc button").forEach(x=>x.classList.toggle("on",x==b));const el=document.querySelectorAll("#tot b");el.forEach(b=>cu(b,tot(b.dataset.k)));const d=tot("don"),m=tot("msgs");$("roi").innerHTML=`العائد المتوقع: كل 1ج إعلان بيجيب <b>${(d/TB).toFixed(1)}ج</b> تبرعات، وتكلفة الرسالة حوالي <b>${f(TB/m)}ج</b>`;if(cur)open(cur)};
+renderTot();
+$("tl").innerHTML=V.map((v,i)=>`<button style="flex:${v.days};background:${C[i]};animation-delay:${i*.1}s" data-i="${i}">${v.name}</button>`).join("");
+$("tld").innerHTML=V.map(v=>`<div style="flex:${v.days}">${dt(v.s)}<br>${dt(v.e)}</div>`).join("");
+$("cards").innerHTML=V.map((v,i)=>`<button class="vc" data-i="${i}"><span class="n">${v.n}</span><h3>${v.name}</h3><small>${v.days} أيام | ${dt(v.s)} – ${dt(v.e)}</small><small>${f(v.budget)}ج</small><div class="bar"><i style="width:0" data-w="${v.budget/TB*100*3}"></i></div><em>اضغط للتفاصيل ←</em></button>`).join("");
+$("ct").innerHTML=["الزقازيق","بلبيس","أبو حماد","منيا القمح","فاقوس","كفر صقر","ديرب نجم","مشتول السوق"].map(x=>`<span class="chip">${x}</span>`).join("");
+$("it").innerHTML=["دفا","التبرعات","الجمعيات الخيرية","صناع الحياة","رسالة","بنك الطعام المصري","مصر الخير","جمعية الأورمان","التكافل الاجتماعي","كسوة","لحاف","أسقف","وصلات مياه","كفالة الأسر","الإطعام"].map(x=>`<span class="chip">${x}</span>`).join("");
+$("ac").innerHTML=[["أول 24 ساعة","تشغيل الهدف على Video Views أو Engagement عشان الإعلان ياخد تفاعل."],["بعد 24 ساعة","عمل Duplicate للحملة وتحويل الهدف إلى Messages."],["Retargeting","استهداف الجمهور اللي تفاعل مع الفيديو أو شاهده بنسبة كبيرة."],["الميزانية","200ج في اليوم لكل فيديو، من 4 إلى 6 أيام حسب الفيديو."],["الـ CTA","في آخر كل فيديو: ابعتلنا كلمة ... وهنقولك كل التفاصيل. وكل فيديو له كلمة مختلفة عشان نعرف أي فيديو جاب كام رسالة."]].map(([a,b])=>`<div class="ac"><button>${a}<span>+</span></button><div>${b}</div></div>`).join("");
+$("ac").onclick=e=>{const a=e.target.closest(".ac");if(a)a.classList.toggle("o")};
+let cur=null;const R=(a)=>`<bdi>${f(a[0])} – ${f(a[1])}</bdi>`;
+function open(i){cur=i;const v=V[i],bx=(k,l,u="")=>`<div class="st"><b>${f(pick(v[k],sc))}${u}</b><span>${l}</span><small>${f(v[k][0])} – ${f(v[k][1])}</small></div>`;
+$("md").innerHTML=`<h3>${v.n}. ${v.name}</h3><p class="sub">من ${dt(v.s)} إلى ${dt(v.e)} | ${v.days} أيام | ${f(v.budget)}ج (${v.days} × 200ج)</p><div class="bar"><i style="width:${v.budget/TB*100}%"></i></div><p class="sub">${Math.round(v.budget/TB*100)}% من ميزانية الحملة</p>
+<div class="mg">${bx("reach","Reach")}${bx("views","Views")}${bx("eng","Engagement")}${bx("clicks","Clicks")}${bx("msgs","رسائل")}${bx("don","تبرعات","ج")}</div>
+<p class="sub">الـ CTA: ابعتلنا كلمة <b style="color:var(--acc)">${v.cta}</b> وهنقولك كل التفاصيل | تكلفة الرسالة حوالي ${f(v.budget/pick(v.msgs,sc))}ج</p>
+<div class="nv"><button data-n="${(i+1)%7}">→ التالي</button><button class="cl" data-n="x">إغلاق</button><button data-n="${(i+6)%7}">السابق ←</button></div>`;$("ov").classList.add("on")}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-i]");if(t){open(+t.dataset.i);return}const n=e.target.closest("[data-n]");if(n){n.dataset.n=="x"?cl():open(+n.dataset.n);return}if(e.target==$("ov"))cl()});
+function cl(){cur=null;$("ov").classList.remove("on")}document.addEventListener("keydown",e=>{if(e.key=="Escape")cl()});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");x.target.querySelectorAll("[data-w]").forEach(b=>b.style.width=b.dataset.w+"%")}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+</script></body></html>
